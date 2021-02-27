@@ -1,5 +1,3 @@
-# Features 
-
 ## Drag menu items from the menu to shelfs
 
 [[images/menu-drag_scrrenshot.jpg]]
