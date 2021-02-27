@@ -1,6 +1,4 @@
-# The commands
-
-This page should give you an Overview of the individual commands, that are currently available in the FG-Tools menu.
+This is an overview of the individual commands, that are currently available in the FG-Tools menu.
 
 ## Smart Open
 
@@ -94,5 +92,5 @@ Moves the pivot to the middle of the selected components.
 
 ## Pivot to Bottom
 
-Moves the pivot to the center of the combined bounding box. 
+Moves the pivot to the centre of the combined bounding box. 
 Except the y-axis which will be at the bottom of the bounding box
