@@ -1,5 +1,3 @@
-# Installation 
-
 ## For Artists
 
 Download the latest version of the repository from [HERE](https://github.com/fabiangeisler/fg-tools/releases) and unzip it into:
